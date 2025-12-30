@@ -1,0 +1,13 @@
+GEM
+  remote: https://rubygems.org/
+  specs:
+    phlex (1.11.0)
+
+PLATFORMS
+  arm64-darwin-22
+
+DEPENDENCIES
+  phlex (~> 1.11)
+
+BUNDLED WITH
+   2.3.3
